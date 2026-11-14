@@ -128,7 +128,7 @@
 
 - 如果项目已有格式化配置，应优先遵循配置，不得擅自修改格式化规则以适应局部代码
 
-- 代码缩进一律采用4个空格 
+- 代码缩进一律采用4个空格
 
 ### 2. 括号换行规则
 
@@ -323,10 +323,10 @@ Doxygen 注释示例：
 示例：
 
 ```
-feat(rename): add batch rename support
-fix(parser): handle empty input
-docs: update installation guide
-refactor(config): simplify configuration loading
+feat: 添加批量重命名支持
+fix: 修复无法识别.txt文件的问题
+docs: 更新了快速开始的指引
+refactor: 简化了配置加载
 ```
 
 提交描述应准确概括本次提交的主要目的，避免使用含义不明确的描述，例如 `update`、`change` 或 `fix bug`
